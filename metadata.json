@@ -1,0 +1,6 @@
+{
+  "name": "Thozhaa",
+  "description": "An empathetic Tanglish chatbot that tracks emotions and intents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
